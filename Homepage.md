@@ -1,0 +1,1 @@
+This note rep just remain daily software or hardware been used handnote, things would be mess.
